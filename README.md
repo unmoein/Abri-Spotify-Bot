@@ -2,7 +2,7 @@
 
 Private Telegram bot that turns Spotify track, album and playlist links into MP3 files, using [spotDL](https://github.com/spotDL/spotify-downloader).
 
-Bot: https://t.me/abrispotifybot
+Sample Bot: https://t.me/abrispotifybot
 
 Songs are matched on YouTube Music by spotDL and sent back as MP3 files with metadata and cover art. Access is limited to the Telegram accounts you list, so strangers cannot use your server.
 

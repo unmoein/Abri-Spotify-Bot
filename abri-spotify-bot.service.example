@@ -3,7 +3,7 @@ Description=Abri Spotify Bot
 After=network-online.target
 Wants=network-online.target
 
-[Service]
+[Service] 
 User=ubuntu
 WorkingDirectory=/home/ubuntu/abri-spotify-bot
 EnvironmentFile=/home/ubuntu/abri-spotify-bot/.env

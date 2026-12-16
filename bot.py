@@ -1,11 +1,10 @@
-"""Private Telegram bot: send a Spotify link, get MP3 files back."""
 import asyncio
 import json
 import logging
 import os
 import re
 import signal
-import sys
+import sys 
 import tempfile
 from pathlib import Path
 

@@ -1,0 +1,15 @@
+[Unit]
+Description=Abri Spotify Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/abri-spotify-bot
+EnvironmentFile=/home/ubuntu/abri-spotify-bot/.env
+ExecStart=/home/ubuntu/abri-spotify-bot/venv/bin/python bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

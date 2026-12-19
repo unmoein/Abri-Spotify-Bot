@@ -3,7 +3,6 @@
 Private Telegram bot that turns Spotify track, album and playlist links into MP3 files, using [spotDL](https://github.com/spotDL/spotify-downloader).
 
 Sample Bot: https://t.me/abrispotifybot 
-(the sample bot runs a newer private version of this project, so it might work faster than the code in this repository.)
 
 Songs are matched on YouTube Music by spotDL and sent back as MP3 files with metadata and cover art. Access is limited to the Telegram accounts you list, so strangers cannot use your server.
 
@@ -94,4 +93,5 @@ Keeping spotDL and yt-dlp current fixes most "download failed" errors.
 - The audio comes from YouTube, not Spotify, so quality is usually about 128 kbps.
 - Telegram bots can upload files up to 50 MB.
 - `cache.json` holds Telegram file IDs. They only work with the same bot token, so delete the file if you switch bots.
+- The sample bot runs a newer private version of this project, so it might work faster than the code in this repository.
 - Use it only for music you have the right to download. You are responsible for how you use it.

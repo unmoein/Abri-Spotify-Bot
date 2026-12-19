@@ -26,10 +26,13 @@ Songs are matched on YouTube Music by spotDL and sent back as MP3 files with met
 ## Install
 
 ```bash
-sudo apt update && sudo apt install -y python3-venv ffmpeg unzip
+sudo apt update && sudo apt install -y python3-venv ffmpeg unzip curl
+
 curl -fsSL https://deno.land/install.sh | DENO_INSTALL=/usr/local sh
 
-git clone <this repository> abri-spotify-bot && cd abri-spotify-bot
+git clone https://github.com/unmoein/Abri-Spotify-Bot.git abri-spotify-bot
+cd abri-spotify-bot
+
 python3 -m venv venv
 venv/bin/pip install -r requirements.txt
 ```
